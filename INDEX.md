@@ -34,6 +34,7 @@ Use this file to find the right document fast. Scan the topic table first, then 
 | AI safety and governance | `docs/overview/ai-driven-robot-safety-governance-arch.md` |
 | Framework comparisons (ROS 2, Viam, YARP) | `docs/overview/general-designs.md` |
 | NATS authentication | `docs/architecture/gorai-nats-auth.md` |
+| Metrics / time-series storage (VictoriaMetrics, not Prometheus) | `docs/architecture/observability-victoriametrics.md` |
 | Third-party component guide | `docs/architecture/third-party-component-ecosystem.md` |
 | Component packaging approach (Caddy model) | `../gorai/docs/package-dev-approach.md` (in gorai repo) |
 | Roadmap / future phases | `docs/overview/FUTURE-ROADMAP.md` |
@@ -75,7 +76,8 @@ Use this file to find the right document fast. Scan the topic table first, then 
 | `robot-description-formats.md` | Analysis of URDF, Xacro, SDF, MJCF robot description languages. |
 | `web-dashboard-research.md` | Dashboard research: Chi + HTMX + Templ, websockets for real-time, uPlot charts, go2rtc video streaming. |
 | `hugo-plan.md` | Website theme evaluation: Docsy vs Hextra for Hugo-based docs site. |
-| `prometheus-idea.md` | Local Prometheus per robot: time-series, PromQL, alerting, 200-500MB RAM, federation for fleets. |
+| `observability-victoriametrics.md` | Why gorai pushes metrics to VictoriaMetrics instead of Prometheus scraping: push model, small footprint, late/backfilled data, retention. Wiring, liveness tradeoff, when Prometheus wins, planned NATS bridge. |
+| `prometheus-idea.md` | *Superseded by `observability-victoriametrics.md`.* Local Prometheus per robot: time-series, PromQL, alerting, 200-500MB RAM, federation for fleets. |
 
 ## docs/specifications/
 
@@ -135,7 +137,7 @@ Use this file to find the right document fast. Scan the topic table first, then 
 | `rdl-auto.md` | RDL-driven code generation: write RDL, auto-generate buildable project skeleton. |
 | `gps.md` | GPS NMEA reader: serial → parsed data → JSON → NATS. |
 | `hailo.md` | Containerized YOLOX person detection on Hailo NPU, RPi 5 + Hailo AI Kit. |
-| `prometheus.md` | Prometheus as local mandatory dependency: time-series, /metrics, PromQL, alerting. |
+| `prometheus.md` | *Superseded by `../architecture/observability-victoriametrics.md`.* Prometheus as local mandatory dependency: time-series, /metrics, PromQL, alerting. |
 | `book.md` | Book outline: 15 chapters, target audience: Go developers entering robotics. |
 | `publication-implementation.md` | Dual-format publishing: mdBook (reading) + MkDocs (reference), single source. |
 | `content-migration.md` | Migration from mdBook/MkDocs to Pandoc + Hugo. Eliminates symlinks. |
@@ -143,6 +145,7 @@ Use this file to find the right document fast. Scan the topic table first, then 
 | `integrated-container-build.md` | RDL schema extension for auto-building container services. |
 | `migrate-to-monolithic.md` | **SUPERSEDED** — see DEPLOYMENT-MODES.md for current approach. |
 | `understand-publish.md` | Current publishing system documentation before migration. |
+| `mqtt-listener-and-ncp-semantics.md` | **Proposal (draft):** enable nats-server's built-in MQTT listener, add auth to the embedded server, MQTT transports for Tasmota/ESPHome/Shelly, one `.state` meaning backed by JetStream, broker-driven death notices, a transport-neutral NCP spec, and a Sparkplug B edge profile. |
 
 ## docs/projects/
 

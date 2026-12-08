@@ -426,4 +426,4 @@ func (p *InferencePool) PutInputBuffer(buf []float32) {
 
 ---
 
-Chapter 16 covers organizing your growing codebase as you add these AI capabilities.
+Chapter 17 covers organizing your growing codebase as you add these AI capabilities.

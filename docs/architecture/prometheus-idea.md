@@ -1,5 +1,7 @@
 # Prometheus Integration for Gorai Monitoring
 
+> **Superseded** by [`observability-victoriametrics.md`](observability-victoriametrics.md): gorai pushes metrics to VictoriaMetrics instead of running Prometheus. Kept for context.
+
 **Status**: Proposal / Analysis
 **Date**: 2025-12-11
 

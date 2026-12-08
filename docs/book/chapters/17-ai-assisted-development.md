@@ -339,4 +339,4 @@ Review generated code, test on hardware, integrate into project.
 
 ---
 
-Chapter 18 concludes with the Gorai vision and your next steps as a developer.
+Chapter 19 concludes with the Gorai vision and your next steps as a developer.

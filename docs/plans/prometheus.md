@@ -1,5 +1,7 @@
 # Prometheus Integration Implementation Plan
 
+> **Superseded** by [`../architecture/observability-victoriametrics.md`](../architecture/observability-victoriametrics.md): gorai pushes metrics to VictoriaMetrics instead of running Prometheus. Kept for context.
+
 This document outlines the implementation steps for integrating Prometheus as a mandatory dependency in Gorai.
 
 ## Overview

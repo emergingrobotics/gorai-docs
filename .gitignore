@@ -1,0 +1,4 @@
+
+# Built example binaries
+archive/examples/*/publisher/publisher
+archive/examples/*/subscriber/subscriber
